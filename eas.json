@@ -1,0 +1,28 @@
+{
+    "cli": {
+        "version": ">= 15.0.6",
+        "appVersionSource": "remote"
+    },
+    "build": {
+        "development": {
+            "developmentClient": true,
+            "distribution": "internal"
+        },
+        "preview": {
+            "distribution": "internal",
+            "android": {
+                "buildType": "apk"
+            },
+            "env": {
+                "CONVEX_DEPLOYMENT": "dev:frugal-swordfish-377",
+                "EXPO_PUBLIC_CONVEX_URL": "https://frugal-swordfish-377.convex.cloud"
+            }
+        },
+        "production": {
+            "autoIncrement": true
+        }
+    },
+    "submit": {
+        "production": {}
+    }
+}
